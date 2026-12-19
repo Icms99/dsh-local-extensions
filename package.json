@@ -1,0 +1,22 @@
+{
+  "name": "dsh-local-extensions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Icms99's self-developed DeepSeek Harness plugins and hand-written skills.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Icms99/dsh-local-extensions.git"
+  },
+  "homepage": "https://github.com/Icms99/dsh-local-extensions#readme",
+  "bugs": {
+    "url": "https://github.com/Icms99/dsh-local-extensions/issues"
+  }
+}

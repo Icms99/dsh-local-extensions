@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Progress commentary",
+    "description": "Makes models narrate like Codex in every session: state the plan before acting, then briefly report key progress, risks, and next steps after each batch of tool calls. Prompt-only: changes no UI, reads no files, uses no network, and makes no extra model calls. Its effect depends on model compliance. Toggle it on the Plugins page; changes apply to subsequent requests. For the least visual noise, set Work step display to Compact."
+  }
+}

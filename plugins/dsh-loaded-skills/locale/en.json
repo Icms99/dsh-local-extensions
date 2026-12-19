@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Loaded skills",
+    "description": "Adds a Loaded skills section to the session panel, rebuilt from committed skill-load records in the full session log: successful skill tool results and explicit skill-invocation injections. Each skill appears once with its load count and latest time; select a row to reveal its latest call record in the conversation. The section stays hidden when a session has no skill loads."
+  }
+}
